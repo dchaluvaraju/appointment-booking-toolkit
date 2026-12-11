@@ -1,0 +1,13 @@
+{
+  "service": "Introductory consultation",
+  "duration": 30,
+  "timezone": "Europe/London",
+  "horizon": 28,
+  "weekly_hours": {
+    "Monday": ["09:00", "13:00"],
+    "Tuesday": ["09:00", "13:00"],
+    "Wednesday": ["09:00", "13:00"],
+    "Thursday": ["09:00", "13:00"],
+    "Friday": ["09:00", "13:00"]
+  }
+}

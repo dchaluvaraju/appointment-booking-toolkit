@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Appointment booking</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+<main>
+  <header><p>Appointment booking</p><h1 id="service">Book a consultation</h1><p id="details"></p></header>
+  <p id="status" role="status"></p>
+  <section aria-labelledby="time-heading">
+    <h2 id="time-heading">Choose a time</h2>
+    <button id="voice" hidden>Find a time by voice</button>
+    <audio id="call-audio" autoplay></audio>
+    <form id="choose">
+      <label for="day">Date</label><select id="day" required></select>
+      <label for="slot">Time</label><select id="slot" required></select>
+      <label for="name">Guest name</label><input id="name" autocomplete="given-name" maxlength="60" required>
+      <button id="review-button">Review booking</button>
+    </form>
+    <form id="review" hidden aria-labelledby="review-title">
+      <h2 id="review-title" tabindex="-1">Review your booking</h2>
+      <p id="summary"></p><button>Confirm booking</button>
+      <button id="edit" type="button">Choose another time</button>
+    </form>
+  </section>
+  <section aria-labelledby="bookings-heading">
+    <h2 id="bookings-heading" tabindex="-1">Your bookings</h2><ul id="bookings"></ul>
+  </section>
+</main>
+</body>
+</html>
